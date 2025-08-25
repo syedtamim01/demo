@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adonis Blossom - Building Dreams Since 2007</title>
+    <meta name="description" content="Adonis Blossom is a trusted real estate developer in Kolkata specializing in luxury residential apartments and green buildings.">
+    
+    <!-- Enhanced Security Headers -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data:; style-src 'self' 'sha256-xyz123'; script-src 'self'; font-src 'self' https:; object-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+    <meta http-equiv="Strict-Transport-Security" content="max-age=63072000; includeSubDomains; preload">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta http-equiv="X-XSS-Protection" content="1; mode=block">
+    <meta http-equiv="Referrer-Policy" content="no-referrer">
+    <meta http-equiv="Permissions-Policy" content="geolocation=(); microphone=(); camera=(); fullscreen=(self)">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="https://r2cdn.perplexity.ai/fonts/FKGroteskNeue.woff2" as="font" type="font/woff2" crossorigin>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__brand">
+                <h2 class="nav__logo">Adonis Blossom</h2>
+            </div>
+            <ul class="nav__menu" id="nav-menu">
+                <li class="nav__item">
+                    <a href="#home" class="nav__link">Home</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#journey" class="nav__link">Journey</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#projects" class="nav__link">Projects</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#reviews" class="nav__link">Reviews</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#blog" class="nav__link">Blog</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#contact" class="nav__link">Contact</a>
+                </li>
+            </ul>
+            <div class="nav__toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero__container container">
+                <div class="hero__content">
+                    <span class="hero__tagline">FEATURED PROJECTS</span>
+                    <h1 class="hero__title">Building Dreams Since 2007</h1>
+                    <p class="hero__description">Experience luxury living with our premium residential apartments across Kolkata. From Thakurpukur to Rajpur, we create homes that blend comfort with modern amenities.</p>
+                    <button class="btn btn--primary hero__cta">ENQUIRE NOW</button>
+                </div>
+                <div class="hero__image">
+                    <div class="hero__image-placeholder" id="hero-project">
+                        <span>Adonis Breathe - Thakurpukur</span>
+                    </div>
+                </div>
+                <div class="hero__carousel">
+                    <div class="carousel__dots">
+                        <span class="dot active" data-project="0"></span>
+                        <span class="dot" data-project="1"></span>
+                        <span class="dot" data-project="2"></span>
+                        <span class="dot" data-project="3"></span>
+                    </div>
+                    <div class="carousel__counter">1/4</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Journey/Metrics Section -->
+        <section class="journey" id="journey">
+            <div class="container">
+                <span class="section__label">MAPPING OUR JOURNEY</span>
+                <h2 class="section__title">The Experience</h2>
+                <div class="metrics__grid" id="metrics-grid">
+                    <!-- Metrics will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects Section -->
+        <section class="projects" id="projects">
+            <div class="container">
+                <span class="section__label">OUR PROJECTS</span>
+                <h2 class="section__title">Featured Projects</h2>
+                <div class="projects__grid" id="projects-grid">
+                    <!-- Projects will be populated by JavaScript -->
+                </div>
+                <div class="projects__cta">
+                    <button class="btn btn--outline projects__button">VIEW ALL PROJECTS</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="benefits">
+            <div class="container">
+                <div class="benefits__container">
+                    <div class="benefits__content">
+                        <span class="section__label">WHY CHOOSE ADONIS BLOSSOM</span>
+                        <h2 class="section__title">Excellence in Real Estate</h2>
+                        <div class="benefits__list" id="benefits-grid">
+                            <!-- Benefits will be populated by JavaScript -->
+                        </div>
+                    </div>
+                    <div class="benefits__image">
+                        <div class="benefits__image-placeholder">
+                            <span>Modern Architecture</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews/Testimonials Section -->
+        <section class="testimonials" id="reviews">
+            <div class="container">
+                <span class="section__label">CUSTOMER REVIEWS</span>
+                <h2 class="section__title">What Our Clients Say</h2>
+                <div class="testimonial__slider">
+                    <div class="testimonial__card">
+                        <div class="testimonial__avatar">
+                            <div class="avatar__circle"></div>
+                        </div>
+                        <div class="testimonial__content">
+                            <p class="testimonial__text" id="testimonial-text"></p>
+                            <div class="testimonial__author">
+                                <h4 class="testimonial__name" id="testimonial-author"></h4>
+                                <span class="testimonial__designation" id="testimonial-designation"></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial__controls">
+                        <button class="testimonial__prev" id="prev-testimonial">‹</button>
+                        <button class="testimonial__next" id="next-testimonial">›</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section class="blog" id="blog">
+            <div class="container">
+                <span class="section__label">LATEST NEWS</span>
+                <h2 class="section__title">Recent Blog Posts</h2>
+                <div class="blog__grid" id="blog-grid">
+                    <!-- Blog posts will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer/Contact -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <h3 class="footer__title">Adonis Blossom</h3>
+                    <p class="footer__description">
+                        Building dreams since 2007. We are one of the most trusted real estate developers in Kolkata, 
+                        specializing in luxury residential apartments with modern amenities and green building practices.
+                    </p>
+                </div>
+                <div class="footer__section">
+                    <h4 class="footer__subtitle">Contact Info</h4>
+                    <p>Email: <a href="mailto:info@adonisblossom.com">info@adonisblossom.com</a></p>
+                    <p>Phone: <a href="tel:+919876543210">+91 98765 43210</a></p>
+                    <p>Address: Kolkata, West Bengal</p>
+                </div>
+                <div class="footer__section">
+                    <h4 class="footer__subtitle">Enquiry Form</h4>
+                    <form class="footer__form" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="contact-name" name="name" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="contact-email" name="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="contact-phone" name="phone" class="form-control" placeholder="Your Phone" required>
+                        </div>
+                        <div class="form-group">
+                            <select id="contact-project" name="project" class="form-control" required>
+                                <option value="">Select Project Interest</option>
+                                <option value="breathe">Adonis Breathe</option>
+                                <option value="aleya">Adonis Aleya</option>
+                                <option value="shree-villa">Shree Villa</option>
+                                <option value="cloud-9">Cloud 9</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="contact-message" name="message" class="form-control" rows="3" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--terracotta btn--sm">Send Enquiry</button>
+                    </form>
+                </div>
+                <div class="footer__section">
+                    <h4 class="footer__subtitle">Quick Links</h4>
+                    <div class="footer__links">
+                        <a href="#home">Home</a>
+                        <a href="#journey">Our Journey</a>
+                        <a href="#projects">Projects</a>
+                        <a href="#reviews">Reviews</a>
+                        <a href="#blog">Blog</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2025 Adonis Blossom. All rights reserved. Building dreams since 2007.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Enquiry Form -->
+    <div class="modal hidden" id="enquiry-modal">
+        <div class="modal__overlay">
+            <div class="modal__content">
+                <button class="modal__close" id="modal-close">&times;</button>
+                <h3>Project Enquiry</h3>
+                <form class="enquiry__form" id="enquiry-form">
+                    <div class="form-group">
+                        <label for="name" class="form-label">Full Name</label>
+                        <input type="text" id="name" name="name" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" id="email" name="email" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone" class="form-label">Phone</label>
+                        <input type="tel" id="phone" name="phone" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="project-interest" class="form-label">Project Interest</label>
+                        <select id="project-interest" name="project" class="form-control" required>
+                            <option value="">Select a project</option>
+                            <option value="breathe">Adonis Breathe - Thakurpukur</option>
+                            <option value="aleya">Adonis Aleya - Rajpur</option>
+                            <option value="shree-villa">Shree Villa - Near Garia</option>
+                            <option value="cloud-9">Cloud 9 - Kanke Road</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="budget" class="form-label">Budget Range</label>
+                        <select id="budget" name="budget" class="form-control">
+                            <option value="">Select budget range</option>
+                            <option value="20-30">20-30 Lakhs</option>
+                            <option value="30-45">30-45 Lakhs</option>
+                            <option value="45-60">45-60 Lakhs</option>
+                            <option value="60+">Above 60 Lakhs</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="form-label">Additional Requirements</label>
+                        <textarea id="message" name="message" class="form-control" rows="4" placeholder="Tell us about your requirements..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--terracotta btn--full-width">Submit Enquiry</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Session timeout warning -->
+    <div class="session-warning hidden" id="session-warning">
+        <div class="session-warning__content">
+            <p>Your session will expire in <span id="countdown">5:00</span></p>
+            <button class="btn btn--sm btn--primary" id="extend-session">Extend Session</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
